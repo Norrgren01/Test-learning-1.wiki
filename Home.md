@@ -5,7 +5,7 @@
 --- 
 serial bidirectional injection-trunking  Explained !
 -# --
-[Banana SBit](http://meai.se/meai.se/www.chipfriend.com_files/chipfriend_index3.jpg)
+[Banana SBit is Good!](https://image.freepik.com/free-photo/banana-split_2592509.jpg)
 
  
 
